@@ -5,3 +5,8 @@ This release includes a wide range of internal changes but the main focus for in
 3. Navigate to the edit content tab and go to the dashboard. 
 4. There should be a list of users and the account should be listed as well. 
 5. Click on your email and select one of the options available. your phone should act accordingly.  
+Did it worked?
+- [ ] Nelson
+- [ ] Jonathan
+- [ ] Dionel
+- [ ] Dioscar
