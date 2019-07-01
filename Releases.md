@@ -10,4 +10,4 @@ This release includes a wide range of internal changes but the main focus for in
 - [ ] Nelson
 - [ ] Jonathan
 - [ ] Dionel
-- [ ] Dioscar
+- [x] Dioscar
