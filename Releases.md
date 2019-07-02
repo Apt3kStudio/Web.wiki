@@ -7,7 +7,7 @@ This release includes a wide range of internal changes but the main focus for in
 5. Click on your email and select one of the options available. your phone should act accordingly.  
 
 **Did it worked?**
-- [ ] Nelson
+- [x] Nelson
 - [ ] Jonathan
 - [ ] Dionel
 - [x] Dioscar
